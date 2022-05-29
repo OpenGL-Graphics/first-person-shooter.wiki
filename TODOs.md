@@ -1,0 +1,4 @@
+# TODOs
+- Instanced geometry (for enemies, trees, & props in general)
+- Improve collision detection with wall (upper parts of wall can be penetrated)
+- Mouse picking using raycasting (current one is buggy: camera ray intersects target even if camera is looking in the opposite direction)
