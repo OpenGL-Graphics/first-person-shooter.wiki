@@ -4,3 +4,4 @@
 - Mouse picking using raycasting (current one is buggy: camera ray intersects target even if camera is looking in the opposite direction)
 - Skeletal animation with Assimp for targets
 - Transparent windows/doors from the inside or the outside (disable face culling or use cubes?).
+- Smarter collision detection between camera & walls/doors (we shouldn't go through walls!).
