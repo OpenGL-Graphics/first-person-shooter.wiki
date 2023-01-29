@@ -5,3 +5,4 @@
 - Skeletal animation with Assimp for targets
 - Transparent windows/doors from the inside or the outside (disable face culling or use cubes?).
 - Smarter collision detection between camera & walls/doors (we shouldn't go through walls!).
+- Joystick support in glfw.
