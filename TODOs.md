@@ -1,5 +1,6 @@
 # TODOs
 - ~~Instanced geometry (for enemies, trees, & props in general)~~
+- Show fps in an ImGui popup instead of window title bar (not visible on Gnome!).
 - Don't render (i.e. cull) objects outside frustum (brute-force or with an Octree).
 - Improve collision detection with wall (upper parts of wall can be penetrated) => use an Octree
 - Mouse picking using raycasting (current one is buggy: camera ray intersects target even if camera is looking in the opposite direction)
